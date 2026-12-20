@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Illustration of the RDU main campus building">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e3b0"/><stop offset=".55" stop-color="#fbf1d6"/><stop offset="1" stop-color="#eaf3ec"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#efe4cb"/></linearGradient>
+  </defs>
+  <rect width="600" height="480" fill="url(#sky)"/>
+  <circle cx="470" cy="110" r="46" fill="#f2c25a" opacity=".9"/>
+  <circle cx="470" cy="110" r="70" fill="#f2c25a" opacity=".18"/>
+  <path d="M0 330 Q120 260 240 320 T480 300 T600 320 V480 H0Z" fill="#9cc2ab"/>
+  <path d="M0 360 Q150 310 300 350 T600 340 V480 H0Z" fill="#6fa588"/>
+  <!-- main building -->
+  <rect x="100" y="250" width="400" height="140" fill="url(#wall)" stroke="#d9c89f" stroke-width="2"/>
+  <rect x="80" y="388" width="440" height="14" fill="#d9c89f"/>
+  <rect x="60" y="400" width="480" height="14" fill="#c8b685"/>
+  <!-- pediment -->
+  <path d="M170 250 L300 170 L430 250 Z" fill="#fffaf0" stroke="#d9c89f" stroke-width="2"/>
+  <circle cx="300" cy="226" r="16" fill="#0b3d2e"/>
+  <circle cx="300" cy="226" r="9" fill="#c9962b"/>
+  <!-- dome -->
+  <path d="M262 170 Q300 90 338 170Z" fill="#14563f"/>
+  <rect x="296" y="72" width="8" height="26" fill="#c9962b"/>
+  <circle cx="300" cy="70" r="6" fill="#c9962b"/>
+  <!-- columns -->
+  <g fill="#fffaf0" stroke="#d9c89f" stroke-width="2">
+    <rect x="178" y="256" width="20" height="132"/><rect x="226" y="256" width="20" height="132"/>
+    <rect x="274" y="256" width="20" height="132"/><rect x="322" y="256" width="20" height="132"/>
+    <rect x="370" y="256" width="20" height="132"/><rect x="402" y="256" width="20" height="132"/>
+  </g>
+  <!-- door -->
+  <path d="M286 388 V330 Q300 310 314 330 V388Z" fill="#0b3d2e"/>
+  <!-- windows wings -->
+  <g fill="#14563f">
+    <rect x="116" y="285" width="34" height="50" rx="17"/><rect x="450" y="285" width="34" height="50" rx="17"/>
+    <rect x="116" y="345" width="34" height="34" rx="4"/><rect x="450" y="345" width="34" height="34" rx="4"/>
+  </g>
+  <!-- trees -->
+  <g><rect x="38" y="360" width="8" height="48" fill="#6b4b2a"/><circle cx="42" cy="350" r="30" fill="#2c7a57"/><circle cx="62" cy="366" r="22" fill="#3a9068"/></g>
+  <g><rect x="554" y="360" width="8" height="48" fill="#6b4b2a"/><circle cx="558" cy="350" r="30" fill="#2c7a57"/><circle cx="538" cy="366" r="22" fill="#3a9068"/></g>
+  <!-- path -->
+  <path d="M255 414 L345 414 L420 480 L180 480Z" fill="#e8dcc0"/>
+  <!-- students -->
+  <g><circle cx="230" cy="448" r="7" fill="#0b3d2e"/><rect x="223" y="456" width="14" height="22" rx="6" fill="#c9962b"/></g>
+  <g><circle cx="372" cy="452" r="7" fill="#0b3d2e"/><rect x="365" y="460" width="14" height="20" rx="6" fill="#14563f"/></g>
+  <!-- birds -->
+  <g fill="none" stroke="#14563f" stroke-width="2" stroke-linecap="round"><path d="M130 100 q8 -9 16 0 q8 -9 16 0"/><path d="M190 140 q6 -7 12 0 q6 -7 12 0"/></g>
+</svg>
